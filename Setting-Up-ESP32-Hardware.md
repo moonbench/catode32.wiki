@@ -1,3 +1,5 @@
+### Wiring
+
 Choose the wiring diagram for your board. Each button connects between GPIO pin and GND (internal pull-ups enabled).
 
 #### ESP32-C6 Wiring
