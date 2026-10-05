@@ -11,7 +11,7 @@ The project supports a number of different languages.
 | `fr` | French |
 | `de` | German |
 
-### Building with a language
+## Building with a language
 
 To use a different language, you need to compile the project with your preferred language. The rewrites happen at compile time, not runtime, to prevent any performance overhead on the running devices.
 
@@ -38,7 +38,7 @@ All player-visible strings are marked with the `t!("...")` macro in the source c
 
 Translation lookup order per string: **language file → English fallback → key itself**. This means a partial translation file is valid; any untranslated key silently falls back to English.
 
-### Adding a new language
+## Adding a new language
 
 1. Create `crates/i18n-macros/translations/<code>.json`
 2. Copy any keys from `en.json` whose values you want to translate, and replace the values with the translated text. Keys you omit fall back to English automatically.
