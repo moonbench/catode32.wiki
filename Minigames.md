@@ -46,7 +46,23 @@ If you collect all the coins and avoid taking any damage then you'll get a "Flaw
 
 ### Memory
 
+<img width="1015" height="507" alt="screen18" src="https://github.com/user-attachments/assets/29135931-2925-4e07-8ce6-446dba0cdde9" />
+
+A match-two game.
+
+Uncover tile, two at a time, and try to find matching pairs. Try to find all the matching pairs with as few flips as possible to get a better score and a better reward.
+
+The number of tiles increases a bit after the first and second time you fully solve it, to increase the difficulty.
+
 ### Maze
+
+<img width="1018" height="507" alt="screen19" src="https://github.com/user-attachments/assets/ca02bcea-b660-406a-8ef9-e6af4b8da365" />
+
+Solve the randomly generated mazes to reach the fish!
+
+The mazes start off pretty easy with the whole maze visible on the screen. But after solving the first two, it will start to grow vertically and horizontally until the goal is no longer visible from the starting position, so you'll have to start searching for the exit!
+
+Some levels have extra coins you can pick up along the way.
 
 ### TicTacToe
 
