@@ -1,4 +1,4 @@
-The game can be run on your computer, which allows you to experiment with it without needing to setup an ESP32. The desktop emulator lives in the `catode32-desktop` crate and uses SDL2 to render the same 128x64 framebuffer to a window.
+The game can be run on your computer, which allows you to experiment with it without needing to setup an ESP32. The desktop emulator lives in the `catode32-desktop` crate.
 
 <img width="1024" height="538" alt="screen08" src="https://github.com/user-attachments/assets/bf33c3e3-28e9-4d1a-af36-4f4c7b349724" />
 
@@ -6,6 +6,8 @@ The game can be run on your computer, which allows you to experiment with it wit
 
 - Rust
 - SDL2
+
+The emulator uses SDL2 to render the same 128x64 framebuffer that would normally render to the hardware screen to a desktop window instead.
 
 On macOS:
 ```bash
@@ -17,9 +19,11 @@ On Debian/Ubuntu:
 sudo apt install libsdl2-dev
 ```
 
-## Running
+## Running the emulator
 
-The workspace default target is `riscv32imac-unknown-none-elf` (for the firmware), so you need to pass `--target` with your host triple when building the desktop crate. Examples:
+The default target when building is for ESP32 (`riscv32imac-unknown-none-elf`). To run it on desktop instead you need to pass `--target` with your host triple when building the desktop crate.
+
+Examples:
 
 Apple Silicon:
 ```bash
@@ -41,11 +45,11 @@ cargo run -p catode32-desktop --target x86_64-unknown-linux-gnu
 | Key | Action |
 |-----|--------|
 | Arrow keys | D-pad |
-| A | A |
-| S | B |
+| A | A (Select) |
+| S | B (Back/Cancel) |
 | Q | Menu 1 |
 | W | Menu 2 |
-| Escape | Quit |
+| Esc | Quit Emulator |
 
 ## Custom colors
 
