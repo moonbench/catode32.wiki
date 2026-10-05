@@ -66,9 +66,29 @@ Some levels have extra coins you can pick up along the way.
 
 ### TicTacToe
 
+<img width="1014" height="502" alt="screen20" src="https://github.com/user-attachments/assets/5010be42-af89-4619-91bd-23931639caee" />
+
+Compete against your pet at a game of tic tac toe. But your pet is really good at it...
+
 ### Hanjie
+
+<img width="1017" height="506" alt="screen12" src="https://github.com/user-attachments/assets/c803b321-10f6-46d7-ab63-c0ca161884ad" />
+
+A classic puzzle game.
+
+The numbers along the top and side indicate the solution you're looking for. For example, if you see `1 2 1` along the side, that means that row should have one dot by itself, then two dots together, then one more dot by itself. When every row and column match the clues then you'll solve the puzzle.
+
+The board will get larger and larger as you solve more puzzles in a row, giving larger rewards.
 
 ### LightsOut
 
+<img width="1016" height="504" alt="screen21" src="https://github.com/user-attachments/assets/71e14e09-47a2-49ff-a4c6-ee457cbc9795" />
+
+Click on a tile to flip it (and its neighbors) from `on` to `off`. Try to get all of the lights `off` to solve it. Do it in "par" or fewer toggles for the best reward.
+
 ### Pipes
+
+<img width="1016" height="507" alt="screen22" src="https://github.com/user-attachments/assets/f49c1cb2-2d07-460a-ae63-9a834deae1b0" />
+
+Rotate the tiles to make a path for the water to flow from the left to the right without spilling. Press "B" to speed up the water when if you solve it early!
 
