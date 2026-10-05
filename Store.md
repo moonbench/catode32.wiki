@@ -6,6 +6,8 @@ You can earn coins through the [minigames](https://github.com/moonbench/catode32
 
 These coins can be spent at the in-game store to help you care for your pet.
 
+## Inventory
+
 At the store you can buy:
 - Meals
 	- Kibble, Cod, Haddock, Trout, Shrimp, Herring, Turkey, Tuna, Salmon, Chicken, Liver, Beef, Lamb
