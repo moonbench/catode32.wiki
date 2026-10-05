@@ -1,34 +1,52 @@
-The game can be run on your computer using pygame, which allows you to experiment with it without needing to setup an ESP32.
+The game can be run on your computer, which allows you to experiment with it without needing to setup an ESP32. The desktop emulator lives in the `catode32-desktop` crate and uses SDL2 to render the same 128x64 framebuffer to a window.
 
-### Requirements
+<img width="1024" height="538" alt="screen08" src="https://github.com/user-attachments/assets/bf33c3e3-28e9-4d1a-af36-4f4c7b349724" />
 
-- Python 3
-- pygame (`pip install pygame`)
+## Requirements
 
-> If your system Python is externally managed (e.g. Homebrew on macOS), use a virtual environment:
-> ```bash
-> python3 -m venv venv
-> source venv/bin/activate
-> pip install pygame
-> ```
+- Rust
+- SDL2
 
-### Running
-
-From the `src/` directory:
-
+On macOS:
 ```bash
-python main_desktop.py
+brew install sdl2
 ```
 
-### Controls
+On Debian/Ubuntu:
+```bash
+sudo apt install libsdl2-dev
+```
+
+## Running
+
+The workspace default target is `riscv32imac-unknown-none-elf` (for the firmware), so you need to pass `--target` with your host triple when building the desktop crate. Examples:
+
+Apple Silicon:
+```bash
+cargo run -p catode32-desktop --target aarch64-apple-darwin
+```
+
+Intel Mac:
+```bash
+cargo run -p catode32-desktop --target x86_64-apple-darwin
+```
+
+Linux:
+```bash
+cargo run -p catode32-desktop --target x86_64-unknown-linux-gnu
+```
+
+## Controls
 
 | Key | Action |
 |-----|--------|
 | Arrow keys | D-pad |
-| Z / X | A / B |
-| A / S | Menu 1 / Menu 2 |
-| Escape | Quit (saves first) |
+| A | A |
+| S | B |
+| Q | Menu 1 |
+| W | Menu 2 |
+| Escape | Quit |
 
-### Save file
+## Save file
 
-The desktop save is stored at `src/save.json`, separate from the device save at `/save.json` on the ESP32.
+The desktop save is stored at `./catode32-save.json` in the current working directory. It is separate from the device save, which lives on the ESP32's `nvs` flash partition.
