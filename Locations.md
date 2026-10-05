@@ -18,7 +18,7 @@ while in the bedroom, they gain an extra bonus to energy and comfort while sleep
 
 When eating in the kitchen, your pet will gain an extra bonus to their fullness and energy, so it's worth going there to feed them. If you feed them their favorite meal or snack in there you can gain an even bigger bonus for them. But you'll want to make sure you maintain variety in their meals so they don't get bored with one type of food.
 
-## Outside (Back yard)
+## Outside (back yard)
 
 Your pet enjoys lounging outside and takes some extra comfort from it. Playing with your pet here consumes less energy and playfulness from them, and rewards them with a bit more fitness.
 
