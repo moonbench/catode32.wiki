@@ -47,6 +47,22 @@ cargo run -p catode32-desktop --target x86_64-unknown-linux-gnu
 | W | Menu 2 |
 | Escape | Quit |
 
+## Custom colors
+
+You can change the screen colors when you launch the emulator. Put the options after `--` so cargo passes them through to the program:
+
+For example, when running on linux:
+```bash
+cargo run -p catode32-desktop --target x86_64-unknown-linux-gnu -- --fg 33ff66 --bg 000000
+```
+
+| Option | Sets | Default |
+|--------|------|---------|
+| `--fg RRGGBB` | Lit pixel color | `23A5CC` |
+| `--bg RRGGBB` | Background color | `0A0A0A` |
+
+Colors are 6-digit hex. The leading `#` is optional (quote it in the shell, e.g. `--fg '#33ff66'`), and `--fg=33ff66` also works. Run with `--help` to see all options.
+
 ## Save file
 
 The desktop save is stored at `./catode32-save.json` in the current working directory. It is separate from the device save, which lives on the ESP32's `nvs` flash partition.
