@@ -21,3 +21,5 @@ To care for your pet, you'll want to:
 - and keep their environment interesting with healthy plants
 
 Your pet will help communicate some of these needs through vocalizations. You can also go to the pet stats page to see them all at any time:
+
+![Stats](https://github.com/user-attachments/assets/5c1b3411-8439-4798-8d96-3da26b280524)
