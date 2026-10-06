@@ -8,9 +8,12 @@ Welcome to the catode32 wiki!
 ## Understanding your pet
 - [Pet Care](https://github.com/moonbench/catode32/wiki/Pet-Care)
 - [Pet Behaviors](https://github.com/moonbench/catode32/wiki/Behaviors)
-- [Locations](https://github.com/moonbench/catode32/wiki/Locations)
 
 ## Providing for your pet
 - [Playing Minigames](https://github.com/moonbench/catode32/wiki/Minigames)
 - [Shopping](https://github.com/moonbench/catode32/wiki/Store)
 - [Vacations](https://github.com/moonbench/catode32/wiki/Vacations)
+
+## Your pet's environment
+- [Locations](https://github.com/moonbench/catode32/wiki/Locations)
+- [Weather](https://github.com/moonbench/catode32/wiki/Weather)
