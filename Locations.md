@@ -2,7 +2,7 @@ Within your pet's home there are a few different spaces for them to hang out. So
 
 You can choose to take your pet to a different location, and sometimes they'll decide to go to different locations on their own.
 
-Beyond those at-home locations, there are also some external locations such as the park, forest, aquarium, and beach which you can visit with your pet by taking vacations via the store.
+Beyond those at-home locations, there are also some external locations such as the park, forest, aquarium, and beach which you can visit with your pet by taking [vacations](https://github.com/moonbench/catode32/wiki/Vacations) via the store.
 
 ## Living room
 
