@@ -1,4 +1,4 @@
-There is a dynamic and detailed weather system that progresses over time, and changes throughout the seasons.
+There is a dynamic, detailed, and forecast-able weather system that progresses over time and changes throughout the seasons.
 
 ## Weather patterns
 
@@ -13,11 +13,15 @@ The possible weather patterns are:
 
 These transition from one to another in sensible ways (i.e., an overcast day might clear up or might start to rain.)
 
-The weather changes with the seasons. It's more likely to be rainy and windy in the spring, more likely to be overcast or snowy in the winter. And in addition, the temperature can go from pretty cold in the winter months to quite hot in the summer months.
-
-The weather has some effects on your pet. Your pet will have their own favorite weather and will get some bonus comfort during those days, even if they're inside just watching the weather through the windows. But also, you don't want your pet to spend too long outside in stormy or snowy weather, or in the heat or cold, or they might end up getting sick!
+The weather changes with the seasons. It's more likely to be rainy and windy in the spring, more likely to be overcast or snowy in the winter. And in addition, the temperature can go from pretty cold in the winter months to quite hot in the summer months. You don't want your pet to spend too long outside in stormy or snowy weather, or in the heat or cold, or they might end up getting sick!
 
 Some cats might get a little startled during lightning strikes too, so you may want to get them calming pets in the bedroom or living room during storms.
+
+## Favorite weather
+
+The weather has some effects on your pet. Your pet will have their own favorite weather and will get some bonus comfort during those days, even if they're inside just watching the weather through the windows.
+
+To learn your pet's favorite weather, press `Menu 1` and navigate down to the `Pet Info` page. Among a lot of other information about your pet you'll see their favorite things listed (meals, snacks, places, toys, and weather).
 
 ## Forecasts
 
