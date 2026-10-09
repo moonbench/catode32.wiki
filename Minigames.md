@@ -8,6 +8,18 @@ Every game rewards coins that you can spend in the store.
 
 ## The games
 
+- [Zoomies](#zoomies)
+- [Breakout](#breakout)
+- [Snake](#snake)
+- [Hunter](#hunter)
+- [Memory](#memory)
+- [Maze](#maze)
+- [TicTacToe](#tictactoe)
+- [Hanjie](#hanjie)
+- [LightsOut](#lightsout)
+- [Pipes](#pipes)
+- [Herding](#herding)
+
 ### Zoomies
 
 <img width="1016" height="506" alt="screen14" src="https://github.com/user-attachments/assets/b6762f60-5d34-4610-af32-90bbb115334d" />
@@ -92,3 +104,8 @@ Click on a tile to flip it (and its neighbors) from `on` to `off`. Try to get al
 
 Rotate the tiles to make a path for the water to flow from the left to the right without spilling. Press "B" to speed up the water when if you solve it early!
 
+### Herding
+
+<img width="1013" height="499" alt="screen46" src="https://github.com/user-attachments/assets/90256a4e-cf0b-4464-830c-d3fec3e1f35a" />
+
+Draw lines through the area to fill in the space. Get 90% of the space filled in to progress to the next level. If the moving enemies touch the line as you're drawing it then you'll have to restart the level. If you isolate some enemies in an area as it fills in they'll be eliminated.
