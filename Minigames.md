@@ -20,6 +20,7 @@ Every game rewards coins that you can spend in the store.
 - [Pipes](#pipes)
 - [Herding](#herding)
 - [Meowltiply](#meowltiply)
+- [Sudokat](#sudokat)
 
 ### Zoomies
 
@@ -116,3 +117,13 @@ Draw lines through the area to fill in the space. Get 90% of the space filled in
 <img width="1014" height="504" alt="screen47" src="https://github.com/user-attachments/assets/b7a4503f-7a48-4c03-9cb0-d5aa05537769" />
 
 A 2048 inspired game. Slide the tiles around to combine like-tiles together. The game ends when there are no possible moves left.
+
+### Sudokat
+
+<img width="1018" height="508" alt="screen49" src="https://github.com/user-attachments/assets/a8079a5e-5a0d-4837-8751-719eabafafd9" />
+
+Sudoku with your cat!
+
+Press `Menu 2` to restart the board or change the difficulty.
+
+This is one of the few games that saves your progress if you exit and return later.
