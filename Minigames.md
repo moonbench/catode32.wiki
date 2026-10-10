@@ -19,6 +19,7 @@ Every game rewards coins that you can spend in the store.
 - [LightsOut](#lightsout)
 - [Pipes](#pipes)
 - [Herding](#herding)
+- [Meowltiply](#meowltiply)
 
 ### Zoomies
 
@@ -109,3 +110,9 @@ Rotate the tiles to make a path for the water to flow from the left to the right
 <img width="1013" height="499" alt="screen46" src="https://github.com/user-attachments/assets/90256a4e-cf0b-4464-830c-d3fec3e1f35a" />
 
 Draw lines through the area to fill in the space. Get 90% of the space filled in to progress to the next level. If the moving enemies touch the line as you're drawing it then you'll have to restart the level. If you isolate some enemies in an area as it fills in they'll be eliminated.
+
+### Meowltiply
+
+<img width="1014" height="504" alt="screen47" src="https://github.com/user-attachments/assets/b7a4503f-7a48-4c03-9cb0-d5aa05537769" />
+
+A 2048 inspired game. Slide the tiles around to combine like-tiles together. The game ends when there are no possible moves left.
