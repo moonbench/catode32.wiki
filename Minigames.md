@@ -6,6 +6,8 @@ The rewards for each game are related to the type of game itself. For example, p
 
 Every game rewards coins that you can spend in the store.
 
+Each of the minigames tries to explore the space of small 1-bit games that can be drawn on the small monochrome 128x64 SSD1306 screens.
+
 ## The games
 
 - [Zoomies](#zoomies)
