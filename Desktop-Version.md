@@ -40,6 +40,11 @@ Linux:
 cargo run -p catode32-desktop --target x86_64-unknown-linux-gnu
 ```
 
+Windows: _(Note: Windows requires additional work to get SDL2 working)_
+```bash
+cargo run -p catode32-desktop --release --target x86_64-pc-windows-msvc
+```
+
 ## Controls
 
 | Key | Action |
