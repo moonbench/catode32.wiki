@@ -4,6 +4,7 @@ Welcome to the catode32 wiki!
 - [Setting Up the Hardware and Software](https://github.com/moonbench/catode32/wiki/Setting-Up-ESP32-Hardware)
 - [Running Desktop Emulation](https://github.com/moonbench/catode32/wiki/Desktop-Version)
 - [Language Support](https://github.com/moonbench/catode32/wiki/International-Language-Support)
+- [Making Backups of the Pet](https://github.com/moonbench/catode32/wiki/Making-Pet-Backups)
 
 ## Understanding your pet
 - [Pet Care](https://github.com/moonbench/catode32/wiki/Pet-Care)
