@@ -51,7 +51,7 @@ The C6 is set as the default in `.cargo/config.toml`.
 
 #### ESP32-C6 Flashing
 ```bash
-cargo run
+cargo run --release
 ```
 
 #### ESP32-C6 Suggested Wiring
@@ -83,7 +83,7 @@ The ESP32-C3 SuperMini doesn't have an RGBLED by default on the dev board so RGB
 
 #### ESP32-C3 Flashing
 ```bash
-cargo run --no-default-features --features c3 --target riscv32imc-unknown-none-elf
+cargo run --release --no-default-features --features c3 --target riscv32imc-unknown-none-elf
 ```
 
 The two chips use different RISC-V variants, so the `--target` flag matters. C6 is `riscv32imac-unknown-none-elf` (with the A extension) and C3 is `riscv32imc-unknown-none-elf` (no A extension). , so you only need to pass `--target` when building for C3.
@@ -120,7 +120,7 @@ The H2 has Bluetooth but no Wi-Fi, so playdates and the Wi-Fi scanner aren't ava
 #### ESP32-H2 Flashing
 
 ```
-cargo run --no-default-features --features h2 --target riscv32imac-unknown-none-elf
+cargo run --release --no-default-features --features h2 --target riscv32imac-unknown-none-elf
 ```
 
 #### ESP32-H2 Suggested Wiring
