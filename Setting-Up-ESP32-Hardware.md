@@ -80,6 +80,8 @@ Each button connects between GPIO pin and GND (internal pull-ups enabled).
 | MENU1  | GPIO3    |
 | MENU2  | GPIO2    |
 
+---
+
 ### ESP32 C3 Supermini
 
 The ESP32-C3 SuperMini doesn't have an RGBLED by default on the dev board so RGB features aren't supported. Everything else works.
@@ -116,6 +118,8 @@ Each button connects between a GPIO pin and GND (internal pull-ups enabled).
 
 > **Note:** The ESP32-C3 configuration avoids strapping pins (GPIO2, GPIO8, GPIO9) to prevent boot issues.
 
+---
+
 ### ESP32-H2 Supermini
 
 The H2 has Bluetooth but no Wi-Fi, so playdates and the Wi-Fi scanner aren't available on it. Everything else works.
@@ -149,6 +153,8 @@ cargo run --release --no-default-features --features h2 --target riscv32imac-unk
 Only the D-pad can wake the H2 from deep sleep. GPIO13 is left free because
 some boards have an LED on it.
 
+---
+
 ### ESP32-S3 Supermini
 
 The ESP32-S3 SuperMini has an RGB LED, Wi-Fi and Bluetooth, so everything works except Zigbee and Thread, which the S3 doesn't have. Every button can wake it from deep sleep.
@@ -179,11 +185,7 @@ cargo +esp run --release --no-default-features --features s3 --target xtensa-esp
 
 `+esp` uses the Xtensa toolchain for this build only. The first build takes several minutes longer than usual, because it also compiles Rust's core library for the S3. Later builds run at normal speed.
 
-If the board doesn't show up as a serial port, put it in download mode: hold **BOOT**, press and release **RESET**, then release **BOOT** and flash again.
-
 #### ESP32-S3 Suggested Wiring
-
-With the USB port at the top, the display, A, B and the menu buttons go up the GPIO1–7 side, and the D-pad goes up the GPIO8–13 side.
 
 **Display (I2C):**
 | Display Pin | ESP32-S3 Pin |
@@ -207,6 +209,8 @@ Each button connects between a GPIO pin and GND (internal pull-ups enabled).
 | MENU2  | GPIO4    |
 
 > **Note:** The layout skips GPIO3, a strapping pin, and leaves GPIO8 and GPIO9 free for [battery monitoring](#adding-battery-monitoring-optional). The RGB LED is built into the board on GPIO48.
+
+---
 
 ## Custom Pin Layouts
 
