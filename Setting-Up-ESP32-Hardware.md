@@ -2,13 +2,16 @@
 - [ESP32-C6 Setup](#esp32-c6-supermini)
 - [ESP32-C3 Setup](#esp32-c3-supermini)
 - [ESP32-H2 Setup](#esp32-h2-supermini)
+- [ESP32-S3 Setup](#esp32-s3-supermini)
 - [Customizing Pin Layouts](#custom-pin-layouts)
-- [Adding Battery Monitoring (Optional)](#adding-battery-monitoring)
+- [Adding Battery Monitoring (Optional)](#adding-battery-monitoring-optional)
 
 ## Software Requirements
 
 - Rust toolchain (install via [rustup](https://rustup.rs))
 - `espflash` (`cargo install espflash`)
+- `espup`, for the ESP32-S3 only (see [ESP32-S3 Setup](#esp32-s3-supermini))
+
 
 ### Installation
 
@@ -35,13 +38,13 @@ cargo run --release -- --port /dev/tty.usbmodem1234
 
 ## Hardware Requirements
 
-- **ESP32-C6 SuperMini** OR **ESP32-C3 SuperMini** development board
+- **ESP32-C6**, **ESP32-C3**, **ESP32-H2** or **ESP32-S3** SuperMini development board
 - **SSD1306 OLED Display** (128x64, I2C)
 - **8 Push Buttons** for input
 
 ## Board Configuration
 
-The project supports both ESP32-C6 and ESP32-C3 boards. Board selection is done through Cargo features on the `catode32-firmware` crate. Exactly one of `c6` or `c3` must be active. C6 is the default.
+The project supports ESP32-C6, C3, H2 and S3 boards. You pick the board with Cargo features on the `catode32-firmware` crate. Exactly one of `c6`, `c3`, `h2` or `s3` must be active. C6 is the default.
 
 ### ESP32-C6 Supermini
 
@@ -99,17 +102,17 @@ The two chips use different RISC-V variants, so the `--target` flag matters. C6 
 |SCL | GPIO21 |
 
 **Buttons:**
-Each button connects between GPIO pin and GND (internal pull-ups enabled).
+Each button connects between a GPIO pin and GND (internal pull-ups enabled).
 | Button | GPIO Pin |
 |--------|----------|
 | UP     | GPIO0    |
 | DOWN   | GPIO1    |
-| LEFT   | GPIO3    |
-| RIGHT  | GPIO4    |
-| A      | GPIO5    |
-| B      | GPIO6    |
-| MENU1   | GPIO07  |
-| MENU2   | GPIO10  |
+| LEFT   | GPIO4    |
+| RIGHT  | GPIO3    |
+| A      | GPIO6    |
+| B      | GPIO5    |
+| MENU1  | GPIO10   |
+| MENU2  | GPIO7    |
 
 > **Note:** The ESP32-C3 configuration avoids strapping pins (GPIO2, GPIO8, GPIO9) to prevent boot issues.
 
@@ -145,6 +148,65 @@ cargo run --release --no-default-features --features h2 --target riscv32imac-unk
 
 Only the D-pad can wake the H2 from deep sleep. GPIO13 is left free because
 some boards have an LED on it.
+
+### ESP32-S3 Supermini
+
+The ESP32-S3 SuperMini has an RGB LED, Wi-Fi and Bluetooth, so everything works except Zigbee and Thread, which the S3 doesn't have. Every button can wake it from deep sleep.
+
+The S3 takes a bit more setup than the other boards. The C3, C6 and H2 have RISC-V processors, which the standard Rust toolchain supports out of the box. The S3 has an Xtensa processor, which needs Espressif's own build of Rust and its own linker.
+
+#### ESP32-S3 Build Tools (one-time)
+
+Install `espup`, Espressif's toolchain installer, then use it to install the Xtensa toolchain:
+```bash
+cargo install espup --locked
+espup install --targets esp32s3 --toolchain-version 1.98.1.0
+```
+
+Use exactly version `1.98.1.0`. Newer versions currently fail to build Catode32, with the error `dangerous relocation: l32r: literal placed after use`.
+
+`espup` also creates `export-esp.sh` in your home folder, a script that puts the Xtensa linker on your `PATH`. Run it in each new terminal before building for the S3:
+```bash
+. ~/export-esp.sh
+```
+
+To skip this step, add that line to your `~/.bashrc` or `~/.zshrc`. It doesn't affect builds for the other boards. On Windows, `espup` creates `export-esp.ps1` in your user folder instead. See the [espup README](https://github.com/esp-rs/espup) for details.
+
+#### ESP32-S3 Flashing
+```bash
+cargo +esp run --release --no-default-features --features s3 --target xtensa-esp32s3-none-elf
+```
+
+`+esp` uses the Xtensa toolchain for this build only. The first build takes several minutes longer than usual, because it also compiles Rust's core library for the S3. Later builds run at normal speed.
+
+If the board doesn't show up as a serial port, put it in download mode: hold **BOOT**, press and release **RESET**, then release **BOOT** and flash again.
+
+#### ESP32-S3 Suggested Wiring
+
+With the USB port at the top, the display, A, B and the menu buttons go up the GPIO1–7 side, and the D-pad goes up the GPIO8–13 side.
+
+**Display (I2C):**
+| Display Pin | ESP32-S3 Pin |
+|--------|----------|
+| VCC | 3V3 |
+| GND | GND |
+| SDA | GPIO6 |
+| SCL | GPIO7 |
+
+**Buttons:**
+Each button connects between a GPIO pin and GND (internal pull-ups enabled).
+| Button | GPIO Pin |
+|--------|----------|
+| UP     | GPIO10   |
+| DOWN   | GPIO11   |
+| LEFT   | GPIO13   |
+| RIGHT  | GPIO12   |
+| A      | GPIO2    |
+| B      | GPIO1    |
+| MENU1  | GPIO5    |
+| MENU2  | GPIO4    |
+
+> **Note:** The layout skips GPIO3, a strapping pin, and leaves GPIO8 and GPIO9 free for [battery monitoring](#adding-battery-monitoring-optional). The RGB LED is built into the board on GPIO48.
 
 ## Custom Pin Layouts
 
@@ -230,6 +292,7 @@ CATODE32_PIN_BATTERY=6 cargo run --release
 | ESP32-C6 | GPIO0–6 | GPIO6 (free in the default wiring) |
 | ESP32-C3 | GPIO0–4 | GPIO2 (free, but a strapping pin) |
 | ESP32-H2 | GPIO1–5 | none free in the default wiring |
+| ESP32-S3 | GPIO1–10 | GPIO8 or GPIO9 (free in the default wiring) |
 
 The build stops with an error if the pin can't read analog voltages or is
 already used by the display or a button.
